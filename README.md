@@ -4,7 +4,7 @@ Senior Gameplay Programmer at [Stairway Games](https://stairwaygames.com/), work
 
 5+ years in Unreal and Unity, from AR/VR apps to shipped multiplayer games on PC, mobile and consoles.
 
-- **Multiplayer:** Unreal replication, ReplicationGraph, push model, client-side prediction, crossplay on Steam, PS5, Xbox and Nintendo Switch 2 via Epic Online Services
+- **Multiplayer:** Unreal replication, ReplicationGraph, push model, client-side prediction, crossplay across Steam and current-gen consoles via Epic Online Services
 - **Tools:** editor and in-game debug tools for designers and artists, Slate, Python editor scripting
 - **Gameplay:** Gameplay Ability System, StateTree, Mass, data-driven progression with save migration
 
