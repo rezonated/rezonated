@@ -1,6 +1,4 @@
-# Hi, I'm Vanan Andreas
-
-Senior Gameplay Programmer at [Stairway Games](https://stairwaygames.com/), working on [Coral Island](https://store.steampowered.com/app/1158160/Coral_Island/).
+Hi, I'm Vanan Andreas, a Senior Gameplay Programmer at [Stairway Games](https://stairwaygames.com/), working on [Coral Island](https://store.steampowered.com/app/1158160/Coral_Island/).
 
 I work on gameplay systems, tools and multiplayer networking.
 
