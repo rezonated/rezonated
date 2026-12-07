@@ -6,7 +6,7 @@ I work on gameplay systems, tools and multiplayer networking.
 - C++, C#, Python, Golang
 - 5+ years of professional experience
 
-[CV](https://rezonated.net/cv/), [projects](https://rezonated.net/projects/), [LinkedIn](https://www.linkedin.com/in/vanan-a-4a2b40141/)
+[CV](https://rezonated.net/cv/), [projects](https://rezonated.net/projects/), [blog](https://rezonated.net/posts/)
 
 ---
 
