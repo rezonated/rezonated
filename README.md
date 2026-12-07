@@ -1,14 +1,14 @@
-# Vanan Andreas
+# Hi, I'm Vanan Andreas
 
 Senior Gameplay Programmer at [Stairway Games](https://stairwaygames.com/), working on [Coral Island](https://store.steampowered.com/app/1158160/Coral_Island/).
 
-5+ years in Unreal and Unity, from AR/VR apps to shipped multiplayer games on PC, mobile and consoles.
+I work on gameplay systems, tools and multiplayer networking.
 
-- **Multiplayer:** Unreal replication, ReplicationGraph, push model, client-side prediction, crossplay across Steam and current-gen consoles via Epic Online Services
-- **Tools:** editor and in-game debug tools for designers and artists, Slate, Python editor scripting
-- **Gameplay:** Gameplay Ability System, StateTree, Mass, data-driven progression with save migration
+- Unreal Engine, Unity
+- C++, C#, Python, Golang
+- 5+ years of professional experience
 
-[CV](https://rezonated.net/cv/), [portfolio](https://rezonated.net/), [LinkedIn](https://www.linkedin.com/in/vanan-a-4a2b40141/)
+[CV](https://rezonated.net/cv/), [projects](https://rezonated.net/projects/), [LinkedIn](https://www.linkedin.com/in/vanan-a-4a2b40141/)
 
 ---
 
